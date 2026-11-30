@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Подтягивания на турнике",
+    "category": "воркаут",
+    "amount": 40,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Жим лёжа",
+    "category": "зал",
+    "amount": 50,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Бег на 5 км",
+    "category": "кардио",
+    "amount": 30,
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Отжимания на брусьях",
+    "category": "воркаут",
+    "amount": 35,
+    "completed": false
+  }
+]
